@@ -1,0 +1,41 @@
+{
+  "name": "scheduler-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "scheduler-agent": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "tsx src/cli.ts",
+    "propose": "tsx src/cli.ts propose",
+    "book": "tsx src/cli.ts book",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "scheduler",
+    "calendar",
+    "gmail",
+    "automation",
+    "cli"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "CLI per automatizzare scheduling di email e calendario con Google Calendar e Gmail",
+  "dependencies": {
+    "@google-cloud/local-auth": "^3.0.1",
+    "commander": "^14.0.2",
+    "dotenv": "^17.2.3",
+    "googleapis": "^169.0.0",
+    "luxon": "^3.7.2",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/luxon": "^3.7.1",
+    "@types/node": "^25.0.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
